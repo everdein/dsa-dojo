@@ -2,8 +2,16 @@
 
 **See the algorithm think.**
 
-[Read the engineering case study](docs/portfolio-case-study.md) for the execution
-model, design tradeoffs, verification evidence, and limits of the product claims.
+Step through an algorithm, predict its next move, then rewind to the decision
+that changed the result. DSA Dojo keeps the code, diagram, and explanation
+on the same step.
+
+I designed the [player](studio/src/player.mjs) to move through a recorded
+execution trace. Keeping the steps in memory makes it easy to jump backward
+without running the algorithm again. Longer traces use more memory.
+
+[Read the portfolio overview](https://everdein.github.io/portfolio/work/dsa-dojo/)
+· [Explore the trace design and tests](docs/portfolio-case-study.md)
 
 [![CI](https://github.com/everdein/dsa-dojo/actions/workflows/ci.yml/badge.svg)](https://github.com/everdein/dsa-dojo/actions/workflows/ci.yml)
 
@@ -11,11 +19,10 @@ model, design tradeoffs, verification evidence, and limits of the product claims
 
 [![DSA Dojo Engineering - data structures, algorithms, architecture, traces, and verification](docs/images/branding/dsa-dojo-github-thumbnail.png)](https://github.com/everdein/dsa-dojo)
 
-DSA Dojo is a framework-free learning product that makes data structures and
-algorithms visible, inspectable, and explainable with JavaScript. Learners can
-move through an execution one decision at a time, connect each state change to
-the code that caused it, and use Sensei Pip, an emotionally responsive original
-guide companion, to reinforce predictions, discoveries, and reusable patterns.
+## Learning features
+
+Sensei Pip guides learners through predictions and helps them spot recurring
+patterns across JavaScript lessons.
 Lesson completion, custom input, and the last visible step are saved locally so
 learners can continue where they stopped without creating an account.
 Both catalogs can be searched and narrowed by topic, reusable pattern, and
